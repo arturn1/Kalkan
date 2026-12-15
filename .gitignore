@@ -1,0 +1,9 @@
+.analysis/node_modules/
+node_modules/
+*.exe
+*.dll
+*.zip
+*.bundle
+test-results/
+*.log
+.DS_Store

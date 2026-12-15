@@ -1,0 +1,9 @@
+{
+  "name": "kalkan-linux",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Experimental Linux display driver for Kalkan Alpha 0416:1100",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "start": "node src/cli.mjs" }
+}

@@ -1,0 +1,2 @@
+# Access for the active local desktop user, only for this USB VID/PID.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0416", ATTRS{idProduct}=="1100", TAG+="uaccess"
